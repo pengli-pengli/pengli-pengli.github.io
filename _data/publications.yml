@@ -29,19 +29,26 @@
 
 journal_articles:
 
+  - authors: Qiu, Y.#*, Martin, C. D., Stoehr, A.,& Li, P.
+    year: 2027
+    title: "Speech meets reading: Orthographic consistency modulates speech sound development in Spanish early readers"
+    topics: [development]
+    journal: Journal of Phonetics
+    doi: 10.1016/j.system.2026.104198
+    
+  - authors: Feng, Q., Xi, X., & Li, P.*
+    year: 2027
+    title: "Seeing perception, touching production: Assessing the effects of audio-visual and audio-tactile training on Mandarin learners’ acquisition of Italian stops"
+    topics: [multimodality]
+    journal: System
+    doi: 10.1016/j.system.2026.104198
+  
   - authors: Li, P., Xi, X.*, & Martin, C. D.
     year: 2026
     title: "The interaction of auditory acuity and L2 input in suprasegmental cue-weighting shifts after study abroad: Mandarin speakers’ perception of Spanish lexical stress"
     topics: [development, individual]
     journal: Second Language Research
     doi: 10.1177/02676583261441156
-    
-  - authors: Feng, Q., Xi, X., & Li, P.*
-    year: 2026
-    title: "Seeing perception, touching production: Assessing the effects of audio-visual and audio-tactile training on Mandarin learners’ acquisition of Italian stops"
-    topics: [multimodality]
-    journal: System
-    doi: 10.1016/j.system.2026.104198
     
   - authors: Yarovich, A.#, Xi, X., Martin, C. D., & Li, P.*
     year: 2026
